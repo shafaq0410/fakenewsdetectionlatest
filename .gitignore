@@ -1,0 +1,44 @@
+# ================= PYTHON =================
+__pycache__/
+*.pyc
+venv/
+.env
+logs/
+data/
+
+# ================= ML / DL ARTIFACTS =================
+*.h5
+*.joblib
+*.pt
+*.bin
+*.safetensors
+
+# Checkpoints & models
+bert_checkpoints/
+**/checkpoint-*/
+backend/model/
+backend/model_checkpoint*
+backend/bert_checkpoints/
+
+# ================= FRONTEND =================
+node_modules/
+build/
+dist/
+
+# ================= GENERATED / SCRAPED FILES =================
+fake_news_project_files/
+
+# ================= IDE / OS =================
+.idea/
+.vscode/
+.DS_Store
+
+
+# ===== ML checkpoints / models =====
+*.pt
+*.bin
+*.safetensors
+bert_checkpoints/
+backend/bert_checkpoints/
+**/checkpoint-*/
+
